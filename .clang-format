@@ -16,3 +16,4 @@ BinPackArguments: false # put arguments on separate lines when a call wraps
 AllowAllArgumentsOnNextLine: false # do not move all arguments together onto the next line of a wrapped call
 PenaltyReturnTypeOnItsOwnLine: 1000000 # strongly prefer keeping the return type with the function name
 PackConstructorInitializers: Never # put each constructor initializer on its own line
+BreakTemplateDeclarations: Yes # put template declarations on its own line
